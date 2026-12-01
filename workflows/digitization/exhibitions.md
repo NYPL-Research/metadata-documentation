@@ -112,6 +112,7 @@ For Metadata Services Staff
 1. When metadata creation is complete:
    1. Toggle the ClickUp task Status to **Metadata Created**
    1. Notify exhibition contacts that metadata has been created
+      1. For SASB exhibitions, closing the ClickUp task is sufficient as the Manager, Metadata Services is the point of contact
    1. It is not necessary to [request rights metadata](/metadata-documentation/workflows/rights/#requesting-rights-metadata) during metadata creation as rights can be requested following digitization during the [approval](/metadata-documentation/workflows/approvals/) process
 1. Corresponding [**Approvals 🔒**](https://app.clickup.com/2305128/v/l/6-180919377-1) are connected to the **Digitization Tracking** task as they are received by Metadata Services
 1. The **Digitization Tracking** task can be closed once all related digitization and approvals are complete
