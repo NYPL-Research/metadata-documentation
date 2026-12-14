@@ -71,7 +71,7 @@ If a link to or from Digital Collections is absent or broken, please let us know
 </dl>
 
 #### Via Archives EAD ID & Archives Components ID
-- When an [Archives EAD ID](/metadata/element/identifier/archives-ead/) is present on an MMS item, the **Archives EAD ID** link will automatically appear on that item's page on DC
+- When an [**Archives EAD ID**](/metadata/element/identifier/archives-ead/) is present on an MMS record and the same value is present as a `local_mss` identifier on the corresponding Archives Portal Admin Interface record, the **Archives EAD ID** link will automatically appear on that item's page on DC
     - From an item view, the **Archives EAD ID** link can be found towards the end of the descriptive metadata in the **Identifiers** section as **Archives EAD ID**
     - Clicking the link will take you to the item's finding aid component in the Archives Portal and will resolve to a URL that uses the [Archives Components ID](/metadata-documentation/metadata/element/identifier/archives-components/)
 
@@ -96,8 +96,8 @@ If a link to or from Digital Collections is absent or broken, please let us know
 {: .warning-title }
 > Known Issue
 >
-> The automated display of digitized assets in Archives Portal display is currently not working as expected. The issue has been shared with Digital for further investigation.
-> <small><br>Last checked February 2025</small>
+> Where `local_mss` identifiers are missing from the corresponding [Archives Portal Admin Interface](https://archives.nypl.org/admin) record, digitized assets will not display automatically in the Archives Portal. Digital is developing a new syncing method to resolve this.
+> <small><br>Last checked December 2026</small>
 
 - Digitized assets for records that are [available globally](/metadata-documentation/dc/criteria/) in Digital Collections are displayed in the Archives Portal
     - For EAD-encoded finding aids, an icon and clickable link will be present to the left of the associated finding aid component ([example](https://archives.nypl.org/mss/3306#detailed))
