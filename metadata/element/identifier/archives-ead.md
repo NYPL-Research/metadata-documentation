@@ -28,7 +28,6 @@ Identifier that correlates [EAD](/metadata-documentation/resources/glossary/#enc
 > Known Issue
 >
 > When present, `local_mss` identifiers in **[Archives Portal Admin Interface](https://archives.nypl.org/admin)** component records import into MMS as **[Archives EAD IDs](https://nypl-research.github.io/metadata-documentation/metadata/element/identifier/archives-ead/)**. Following the ArchivesSpace upgrade to version 4.2, `local_mss` identifiers are no longer generated, and existing ones are removed from **[Archives Portal Admin Interface](https://archives.nypl.org/admin)** component records whenever finding aids are updated. If a corresponding record in the [Archives Portal Admin Interface](https://archives.nypl.org/admin) is missing a `local_mss` identifier, digitized assets will not display automatically in the Archives Portal. Digital is developing a new syncing method to resolve this.
->
 > <small><br>Last checked December 2026</small>
 
 ## Guidelines
